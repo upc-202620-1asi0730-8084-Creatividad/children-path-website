@@ -1089,6 +1089,7 @@ textarea.form-control {
 
 .team-video-section .section-title {
   margin-bottom: 32px;
+  color: var(--color-white);
 }
 
 .team-grid {

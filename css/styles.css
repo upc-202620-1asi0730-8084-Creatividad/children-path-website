@@ -1093,7 +1093,7 @@ textarea.form-control {
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -1334,7 +1334,6 @@ textarea.form-control {
   .how-grid,
   .plans-grid,
   .testimonials-grid,
-  .team-grid,
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1372,6 +1371,7 @@ textarea.form-control {
   .how-grid,
   .plans-grid,
   .testimonials-grid,
+  .team-grid,
   .about-gallery,
   .footer-grid,
   .form-grid {

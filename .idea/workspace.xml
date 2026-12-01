@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="313e08c6-6a2b-4954-87b3-022d32214eb7" name="Changes" comment="feat: eliminate">
+      <change beforePath="$PROJECT_DIR$/.vscode/tasks.json" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="develop" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;perghormaru-pixel&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-website.git&quot;,
+    &quot;accountId&quot;: &quot;1e19ba44-6e2e-4fc9-af1a-3fc7f34b9d1c&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000004754468" />
+      <entry key="MS500" value="1.0155150141586662" />
+      <entry key="S2" value="2.013435108249757" />
+      <entry key="S5" value="4.593450845976161" />
+      <entry key="S10" value="7.2029048922286725" />
+      <entry key="S30" value="10.487205997021963" />
+      <entry key="S60" value="11.648484602883984" />
+      <entry key="M2" value="12.298289222396576" />
+      <entry key="M5" value="12.712783504756489" />
+      <entry key="M10" value="12.855276631623454" />
+      <entry key="M15" value="12.903267950402723" />
+      <entry key="M30" value="12.951508569216468" />
+      <entry key="H1" value="12.975722838226073" />
+      <entry key="H2" value="12.987853545622503" />
+      <entry key="H4" value="12.993924802949595" />
+      <entry key="D1" value="12.998987193439884" />
+      <entry key="W1" value="12.999855306643601" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9395227496607049" />
+      <entry key="MS500" value="1.0029058611079924" />
+      <entry key="S2" value="1.9852717030348246" />
+      <entry key="S5" value="4.499542572236127" />
+      <entry key="S10" value="7.090680279860162" />
+      <entry key="S30" value="10.417028027371018" />
+      <entry key="S60" value="11.607162302806259" />
+      <entry key="M2" value="12.275846663171881" />
+      <entry key="M5" value="12.703346915003758" />
+      <entry key="M10" value="12.850478914096838" />
+      <entry key="M15" value="12.900051607110202" />
+      <entry key="M30" value="12.949891410646673" />
+      <entry key="H1" value="12.97491200194484" />
+      <entry key="H2" value="12.987447561944741" />
+      <entry key="H4" value="12.993721669565108" />
+      <entry key="D1" value="12.998953318202988" />
+      <entry key="W1" value="12.999850466842084" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3M3yrZkyN6rnAbpkh30UvZ6ZIQm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "D:/UPC/2026-02/Aplicaciones Web - Virtual/children-path-site",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.9437.145" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="313e08c6-6a2b-4954-87b3-022d32214eb7" name="Changes" comment="" />
+      <created>1794593745037</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794593745037</updated>
+      <workItem from="1794593746056" duration="1335000" />
+      <workItem from="1794595288466" duration="7000" />
+      <workItem from="1794595512078" duration="11000" />
+      <workItem from="1796099470205" duration="316000" />
+    </task>
+    <task id="LOCAL-00001" summary="feat(product): adding about the product.">
+      <option name="closed" value="true" />
+      <created>1794594593835</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1794594593835</updated>
+    </task>
+    <task id="LOCAL-00002" summary="feat: eliminate">
+      <option name="closed" value="true" />
+      <created>1796099656139</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796099656139</updated>
+    </task>
+    <task id="LOCAL-00003" summary="feat: eliminate">
+      <option name="closed" value="true" />
+      <created>1796099674298</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796099674298</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat(product): adding about the product." />
+    <MESSAGE value="feat: eliminate" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: eliminate" />
+  </component>
+</project>
